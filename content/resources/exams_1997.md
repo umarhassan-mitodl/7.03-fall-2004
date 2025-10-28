@@ -6,8 +6,6 @@ description: This collection of exams given in past years is affectionately know
 file: /courses/7-03-genetics-fall-2004/bb432c67b6ac1d92f642943feb0c1898_exams_1997.pdf
 file_size: 639346
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

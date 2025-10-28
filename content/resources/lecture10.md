@@ -4,8 +4,6 @@ description: Summary of topics covered in lecture.
 file: /courses/7-03-genetics-fall-2004/765234abe048db06e3f9caf1cf7825b1_lecture10.pdf
 file_size: 99442
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

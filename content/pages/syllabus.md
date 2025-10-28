@@ -21,7 +21,7 @@ There are no assigned readings for this class although we recommend the followin
 
 Griffiths, Anthony J. F., Jeffrey H. Miller, David T. Suzuki, Richard C. Lewontin, and William M. Gelbart. _An Introduction to Genetic Analysis_. 7th ed. New York: W. H. Freeman, 2000. ISBN: 9780716735205.
 
-Check out the National Center for Biotechnology Information ([NCBI](http://www.ncbi.nlm.nih.gov/)), [PubMed](http://www.ncbi.nlm.nih.gov/Literature/index.html), Web site for an [online version](http://www.ncbi.nlm.nih.gov/books/bv.fcgi?call=bv.View..ShowTOC&rid=iga.TOC) of this textbook.
+Check out the National Center for Biotechnology Information ({{% resource_link "8db30be4-f2a3-47ae-93b5-5f84a7066ce4" "NCBI" %}}), {{% resource_link "b7545895-8725-4bfa-812f-f79e9aa49274" "PubMed" %}}, Web site for an {{% resource_link "3997d044-ab1a-4875-8724-274f1c56b81a" "online version" %}} of this textbook.
 
 Assignments and Exams
 ---------------------

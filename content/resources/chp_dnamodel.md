@@ -4,8 +4,6 @@ description: CHP Image showing a DNA model.
 file: /courses/7-03-genetics-fall-2004/26761d9837231a2ecb5a02edb91c0ef7_chp_dnamodel.jpg
 file_size: 35086
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

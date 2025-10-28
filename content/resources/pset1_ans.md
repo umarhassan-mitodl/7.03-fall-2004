@@ -4,8 +4,6 @@ description: Solutions for assigned homework problems.
 file: /courses/7-03-genetics-fall-2004/d41562b5f653a7b025cab2b789a76598_pset1_ans.pdf
 file_size: 135375
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
